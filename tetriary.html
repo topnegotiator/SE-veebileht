@@ -4,446 +4,312 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Matkajad - Meelespea</title>
-
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="checklist.css">
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+        function clearChecklist(category) {
+            const tasks = document.querySelectorAll("." + category);
+            tasks.forEach(task => {
+                task.checked = false;
+            });
+        }
+    </script>
 </head>
 
 <body>
-
-    <!-- HEADER -->
     <header class="main-header">
-
         <div class="header-left">
-
             <div class="logo">
                 <img class="logo" src="logo.png" alt="Matkajad logo">
             </div>
-
             <div class="title">
                 <h1>Matkajad</h1>
             </div>
-
         </div>
-
-
         <div class="header-right">
-
             <nav>
                 <ul class="navigation">
-
                     <li>
                         <a href="index.html">Avaleht</a>
                     </li>
-
                     <li>
                         <a href="secondary.html">Matkakohad</a>
                     </li>
-
                     <li>
                         <a href="tetriary.html">Meelespea</a>
                     </li>
-
                 </ul>
             </nav>
-
         </div>
-
     </header>
 
-
-    <!-- CHECKLIST -->
     <main class="main-content checklist-page">
-
         <div class="checklist-container">
-
             <h1>Matkaasjade meelespea</h1>
-
-
             <p class="checklist-intro">
                 Enne matkale minekut vaata kindlasti üle ilmateade ning pane
                 ennast vastavalt ilmale riidesse. Kontrolli nimekiri läbi,
                 et kõik vajalik saaks kaasa võetud.
             </p>
-
-
-            <!-- KOTTI PAKKIMINE -->
             <div class="checklist">
-
                 <h2>🎒 Kotti pakkimine</h2>
-
                 <label>
                     <input type="checkbox" class="kott">
                     Matkakott
                 </label>
-
                 <label>
                     <input type="checkbox" class="kott">
                     Veepudel
                 </label>
-
                 <label>
                     <input type="checkbox" class="kott">
                     Toit / snäkid
                 </label>
-
                 <label>
                     <input type="checkbox" class="kott">
                     Telefon
                 </label>
-
                 <label>
                     <input type="checkbox" class="kott">
                     Akupank
                 </label>
-
                 <label>
                     <input type="checkbox" class="kott">
                     Taskulamp
                 </label>
-
                 <label>
                     <input type="checkbox" class="kott">
                     Esmaabikomplekt
                 </label>
-
                 <label>
                     <input type="checkbox" class="kott">
                     Kaart / kompass
                 </label>
-
                 <label>
                     <input type="checkbox" class="kott">
                     Päikesekreem
                 </label>
-
                 <label>
                     <input type="checkbox" class="kott">
                     Prügikott
                 </label>
-
                 <label>
                     <input type="checkbox" class="kott">
                     Vihmakeep
                 </label>
-
-                <button
-                    class="clear-button"
-                    onclick="clearChecklist('kott')">
+                <button class="clear-button" onclick="clearChecklist('kott')">
                     Tühjenda
                 </button>
 
             </div>
 
 
-            <!-- RIIETUS -->
             <div class="checklist">
-
                 <h2>👕 Riietus</h2>
-
                 <label>
                     <input type="checkbox" class="riietus">
                     Matkapüksid
                 </label>
-
                 <label>
                     <input type="checkbox" class="riietus">
                     T-särk
                 </label>
-
                 <label>
                     <input type="checkbox" class="riietus">
                     Soe pluus / fliis
                 </label>
-
                 <label>
                     <input type="checkbox" class="riietus">
                     Jope
                 </label>
-
                 <label>
                     <input type="checkbox" class="riietus">
                     Vihmajope
                 </label>
-
                 <label>
                     <input type="checkbox" class="riietus">
                     Varusokid
                 </label>
-
                 <label>
                     <input type="checkbox" class="riietus">
                     Aluspesu
                 </label>
-
                 <label>
                     <input type="checkbox" class="riietus">
                     Müts
                 </label>
-
                 <label>
                     <input type="checkbox" class="riietus">
                     Kindad
                 </label>
-
                 <label>
                     <input type="checkbox" class="riietus">
                     Matkasaapad
                 </label>
-
-                <button
-                    class="clear-button"
-                    onclick="clearChecklist('riietus')">
+                <button class="clear-button" onclick="clearChecklist('riietus')">
                     Tühjenda
                 </button>
 
             </div>
-
-
-            <!-- ÖÖBIMINE -->
             <div class="checklist">
-
                 <h2>🏕️ Ööbimine</h2>
-
                 <label>
                     <input type="checkbox" class="oobimine">
                     Telk
                 </label>
-
                 <label>
                     <input type="checkbox" class="oobimine">
                     Magamiskott
                 </label>
-
                 <label>
                     <input type="checkbox" class="oobimine">
                     Magamismatt
                 </label>
-
                 <label>
                     <input type="checkbox" class="oobimine">
                     Padi
                 </label>
-
                 <label>
                     <input type="checkbox" class="oobimine">
                     Pealamp
                 </label>
-
                 <label>
                     <input type="checkbox" class="oobimine">
                     Sääsetõrje
                 </label>
-
-                <button
-                    class="clear-button"
-                    onclick="clearChecklist('oobimine')">
+                <button class="clear-button" onclick="clearChecklist('oobimine')">
                     Tühjenda
                 </button>
 
             </div>
 
-
-            <!-- SÖÖK JA JOOK -->
             <div class="checklist">
-
                 <h2>🍎 Söök ja jook</h2>
-
                 <label>
                     <input type="checkbox" class="sook">
                     Joogivesi
                 </label>
-
                 <label>
                     <input type="checkbox" class="sook">
                     Võileivad
                 </label>
-
                 <label>
                     <input type="checkbox" class="sook">
                     Snäkid
                 </label>
-
                 <label>
                     <input type="checkbox" class="sook">
                     Puuviljad
                 </label>
-
                 <label>
                     <input type="checkbox" class="sook">
                     Matkatoit
                 </label>
-
                 <label>
                     <input type="checkbox" class="sook">
                     Priimus
                 </label>
-
                 <label>
                     <input type="checkbox" class="sook">
                     Gaas
                 </label>
-
                 <label>
                     <input type="checkbox" class="sook">
                     Sööginõud
                 </label>
-
                 <label>
                     <input type="checkbox" class="sook">
                     Lusikas / kahvel
                 </label>
-
-                <button
-                    class="clear-button"
-                    onclick="clearChecklist('sook')">
+                <button class="clear-button" onclick="clearChecklist('sook')">
                     Tühjenda
                 </button>
 
             </div>
 
-
-            <!-- HÜGIEEN -->
             <div class="checklist">
-
                 <h2>🧼 Hügieen</h2>
-
                 <label>
                     <input type="checkbox" class="hygieen">
                     Hambahari
                 </label>
-
                 <label>
                     <input type="checkbox" class="hygieen">
                     Hambapasta
                 </label>
-
                 <label>
                     <input type="checkbox" class="hygieen">
                     Kätepuhastusvahend
                 </label>
-
                 <label>
                     <input type="checkbox" class="hygieen">
                     Niisked salvrätikud
                 </label>
-
                 <label>
                     <input type="checkbox" class="hygieen">
                     Tualettpaber
                 </label>
-
                 <label>
                     <input type="checkbox" class="hygieen">
                     Väike rätik
                 </label>
-
-                <button
-                    class="clear-button"
-                    onclick="clearChecklist('hygieen')">
+                <button class="clear-button" onclick="clearChecklist('hygieen')">
                     Tühjenda
                 </button>
 
             </div>
 
-
-            <!-- OHUTUS -->
             <div class="checklist">
-
                 <h2>🩹 Ohutus</h2>
-
                 <label>
                     <input type="checkbox" class="ohutus">
                     Esmaabikomplekt
                 </label>
-
                 <label>
                     <input type="checkbox" class="ohutus">
                     Plaastrid
                 </label>
-
                 <label>
                     <input type="checkbox" class="ohutus">
                     Desinfitseerimisvahend
                 </label>
-
                 <label>
                     <input type="checkbox" class="ohutus">
                     Ravimid
                 </label>
-
                 <label>
                     <input type="checkbox" class="ohutus">
                     Telefon
                 </label>
-
                 <label>
                     <input type="checkbox" class="ohutus">
                     Hädaabinumber
                 </label>
-
                 <label>
                     <input type="checkbox" class="ohutus">
                     Taskulamp / pealamp
                 </label>
-
-                <button
-                    class="clear-button"
-                    onclick="clearChecklist('ohutus')">
+                <button class="clear-button" onclick="clearChecklist('ohutus')">
                     Tühjenda
                 </button>
-
             </div>
-
         </div>
-
     </main>
 
 
     <!-- FOOTER -->
     <footer class="footer">
-
         <div class="footer-container">
-
-            <p class="copyright">
-                © 2026 Matkajad
-            </p>
-
+            <p class="copyright"> © 2026 Matkajad</p>
             <nav class="footer-links">
-
                 <a href="index.html">Avaleht</a>
-
                 <a href="secondary.html">Matkakohad</a>
-
                 <a href="tetriary.html">Meelespea</a>
-
             </nav>
-
         </div>
-
     </footer>
-
-
-    <!-- JAVASCRIPT -->
-    <script>
-
-        function clearChecklist(category) {
-
-            const tasks = document.querySelectorAll("." + category);
-
-            tasks.forEach(task => {
-                task.checked = false;
-            });
-
-        }
-
-    </script>
 
 </body>
 
