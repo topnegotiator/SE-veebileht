@@ -10,6 +10,7 @@ Meie rühma „Matkajad“ projektiks on veebileht, mis tutvustab erinevaid Eest
 - [Teine leht – secondary.html](secondary.html)
 - [Kolmas leht – tetriary.html](tetriary.html)
 - [CSS – styles.css](styles.css)
+- [CSS - checklist.css](checklist.css)
 
 ## GitHubi töökorraldus
 
