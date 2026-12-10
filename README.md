@@ -28,6 +28,7 @@ Kui rühmaliige ei osale aktiivselt, proovime esmalt temaga olukorra läbi aruta
 
 ## JavaScriptil kasutatud allikad
 MDN Web Docs – Document.querySelectorAll()
+
 MDN Web Docs – HTMLInputElement.checked
 
 ## Tekkinud probleemid rühmatöös
