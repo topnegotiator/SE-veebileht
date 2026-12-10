@@ -26,6 +26,10 @@ Projekti käigus oleme pidanud oluliseks ka omavahelist suhtlust ja seda, et pro
 
 Kui rühmaliige ei osale aktiivselt, proovime esmalt temaga olukorra läbi arutada ning vajadusel jaotame ülesanded ümber. Kui probleem jätkub, anname sellest teada ka õppejõule.
 
+## JavaScriptil kasutatud allikad
+MDN Web Docs – Document.querySelectorAll()
+MDN Web Docs – HTMLInputElement.checked
+
 ## Tekkinud probleemid rühmatöös
 
 Meil on tekkinud mure ühe rühmaliikme, Vladaga. Teame, et tal on praegu keeruline olukord ja ta liigub haiglate vahel, mistõttu mõistame, et tal ei pruugi olla võimalik projektis sama aktiivselt osaleda nagu meil. Samas on tema osalemine viimastel päevadel olnud üsna vähene ning temaga on olnud raske ühendust saada.
